@@ -6,7 +6,7 @@ author: meowybnuuy
 ---
 
 # Preface
-**__This writeup was not AI generated.__**
+**This writeup was not AI generated.**
 
 I am not a security researcher, there are people who are far better than me that are more knowledgeable than me on things such as exploiting bugs. All of this is "for fun" and purely learning experience for myself.
 
