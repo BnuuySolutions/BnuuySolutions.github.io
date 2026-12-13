@@ -2,11 +2,11 @@
 date: 2026-02-01
 title: "The path to pwning the PS VR2 (part 1) - \"Recovery mode\""
 description: "How a fatal mistake in the PS VR2 authentication code leads to us discovering a way to enter a \"recovery mode\", allowing us to downgrade the PS VR2 to any firmware."
-author: whatdahopper
+author: meowybnuuy
 ---
 
 # Preface
-I am not a security researcher, there are people who are far better than me that are more knowledgable than me on things such as exploiting bugs inside poorly written code. All of this is "for fun" and purely learning experience for myself and others.
+I am not a security researcher, there are people who are far better than me that are more knowledgeable than me on things such as exploiting bugs inside poorly written code. All of this is "for fun" and purely learning experience for myself and others.
 
 # The story
 So, for months, I had been attempting to research potential entry points for jailbreaking the PS VR2, and found nothing. The context is that, I had been wanting to enable more features on PC, such as eye tracking camera frames and headset vibration, having these features on PC would open the door for so many features and possibilities, but alas, it seemed impossible.
